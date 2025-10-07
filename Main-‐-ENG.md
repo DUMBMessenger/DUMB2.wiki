@@ -2,4 +2,4 @@
 
 **Wiki has RU and ENG Lang Only!**
 
-DUMB has a Simple API, Real Time Support And almost Working VoIP (yeah...)
+DUMB has a Simple API, Real Time Support And Working VoIP (thanks WebRTC)
